@@ -1,0 +1,169 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Morgan Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"  />
+
+    <!-- Particles.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+</head>
+ <body>
+ <!-- Your custom JS -->
+<script src="particles.js"></script>
+
+ <div id="particles-js"></div>
+    
+
+        
+        <div class="header-content">
+            <h1 class="blog-title">Nisha Saud</h1>
+            <p class="blog-subtitle">App developer and Tech Enthusiast</p>
+            <div class="nav-3d">
+                <div class="nav-item" onclick="scrollToSection('about')">About</div>
+                <div class="nav-item" onclick="scrollToSection('skills')">Skills</div>
+                <div class="nav-item" onclick="scrollToSection('portfolio')">Projects</div>
+                <div class="nav-item" onclick="scrollToSection('contact')">Contact</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I'm Nisha </p>
+                    <p>Computer Engineering student , having interest in building apps and learning new things. </p>
+                    <p> Currently, I’m learning Flutter for mobile apps and diving into backend development to become a full-stack developer. I’m also exploring DevOps practices to streamline deployments and improve workflows. Along the way, I’ve built a foundation in web development and continue to enhance my skills to create interactive and efficient applications.</p>
+                </div> 
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+   <section id="skills" class="section">
+    <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>HTML,CSS,JavaScript,React</h3>
+                <p>Have their basic knowledge in beginning of learning phase , to understand how the web works  </p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Flutter</h3>
+                <p>Building cross-platform mobile apps with clean UI and functionality.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <h3>Firebase</h3>
+                <p>Realtime database, authentication, and cloud storage integration.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fas fa-cogs"></i>
+                </div>
+                <h3>DevOps</h3>
+                <p>Learning CI/CD, deployment pipelines, and workflow automation.</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">
+                    <i class="fab fa-github"></i>
+                </div>
+                <h3>Git / GitHub</h3>
+                <p>Version control, collaboration, and managing code repositories.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Portfolio Section -->
+   <section id="project" class="section">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+        <div class="project-grid">
+            <a href="https://github.com/Neesa-Saud/Municipality_app__.git" target="_blank" rel="noopener noreferrer" class="project-item-link">
+                <div class="project-item">
+                    <div class="project-image">
+                        <i class="fas fa-p"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Problem Posting App</h3>
+                        <p>Local peoples post the problems</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://github.com/Neesa-Saud/Flutter-Movie-App.git" target="_blank" rel="noopener noreferrer" class="project-item-link">
+                <div class="project-item">
+                    <div class="project-image">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>IMDB Movie App</h3>
+                        <p>For Practising Rest API</p>
+                    </div>
+                </div>
+            </a>
+            <a href="https://github.com/Neesa-Saud/Food-Ordering-App" target="_blank" rel="noopener noreferrer" class="project-item-link">
+                <div class="project-item">
+                    <div class="project-image">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Food Ordering App</h3>
+                        <p>For learning Bloc State Management</p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea class="form-control" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-3d">
+        <div class="container">
+            <div class="social-links">
+                
+                <a href="https://github.com/Neesa-Saud" class="social-link" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/feed/" class="social-link" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </footer>
+    </body>
